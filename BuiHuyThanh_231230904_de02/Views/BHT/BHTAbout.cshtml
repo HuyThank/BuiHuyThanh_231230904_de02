@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "Thông tin sinh viên";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center text-primary mb-4">@ViewData["Title"]</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <table class="table table-bordered table-striped">
+                <tbody>
+                    <tr>d
+                        <th class="text-end" width="40%">Họ và tên:</th>
+                        <td>Bùi Huy Thành</td>
+                    </tr>
+                    <tr>
+                        <th class="text-end">Mã sinh viên:</th>
+                        <td>231230904</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="text-center mt-4">
+        <a asp-controller="BHT" asp-action="BHT" class="btn btn-outline-primary">
+            Quay về trang chủ
+        </a>
+    </div>
+</div>
